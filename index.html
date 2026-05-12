@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Clock</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="wrapper">
+  <span class="label">// System Clock v1.0</span>
+
+  <div class="clock-card" id="clockCard">
+    <div class="time-display">
+
+      <div class="time-block">
+        <div class="digits" id="hours" data-val="00">00</div>
+        <div class="time-unit">HRS</div>
+      </div>
+
+      <div class="separator">:</div>
+
+      <div class="time-block">
+        <div class="digits" id="minutes" data-val="00">00</div>
+        <div class="time-unit">MIN</div>
+      </div>
+
+      <div class="separator">:</div>
+
+      <div class="time-block">
+        <div class="digits" id="seconds" data-val="00">00</div>
+        <div class="time-unit">SEC</div>
+      </div>
+
+    </div>
+
+    <div class="seconds-bar-wrap">
+      <div class="seconds-bar-track">
+        <div class="seconds-bar-fill" id="secBar" style="width:0%"></div>
+      </div>
+      <div class="seconds-label" id="secLabel">0 / 60 SEC</div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <span class="ampm-badge" id="ampm"></span>
+    <button class="toggle-btn" onclick="toggleFormat()">12H / 24H</button>
+  </div>
+
+  <div class="date-strip" id="dateStrip">— Loading —</div>
+
+  <div class="alarm-section">
+    <div class="alarm-label">// Alarm</div>
+    <div class="alarm-row">
+      <input class="alarm-input" type="time" id="alarmInput" />
+      <button class="alarm-set-btn" onclick="setAlarm()">Set</button>
+      <button class="alarm-set-btn alarm-clear-btn" onclick="clearAlarm()">Clear</button>
+    </div>
+    <div class="alarm-status" id="alarmStatus">No alarm set</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
